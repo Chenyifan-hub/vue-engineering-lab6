@@ -1,6 +1,6 @@
 # 实验六 · Vue 工程化体验
 
-[打开实验看板](https://chenyifan-hub.github.io/vue-engineering-lab6/) · [问题版](https://chenyifan-hub.github.io/vue-engineering-lab6/perf/slow.html) · [优化版](https://chenyifan-hub.github.io/vue-engineering-lab6/perf/fast.html)
+[下载实验报告](evidence/report.docx) · [打开实验看板](https://chenyifan-hub.github.io/vue-engineering-lab6/) · [问题版](https://chenyifan-hub.github.io/vue-engineering-lab6/perf/slow.html) · [优化版](https://chenyifan-hub.github.io/vue-engineering-lab6/perf/fast.html)
 
 选择「粉丝列表」，进入演示登录。登录后回到原页，切换虚拟滚动可直接对比 DOM 行数。到「用户主页」切换李雷和韩梅梅，观察本人编辑按钮的变化。点击「模拟 500」检查错误提示。
 
