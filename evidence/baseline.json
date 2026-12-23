@@ -1,0 +1,65 @@
+{
+  "chrome": "159.0.8154.108",
+  "slow": {
+    "rows": 2000,
+    "dom": 2685,
+    "tasks": [
+      [
+        1133,
+        70
+      ]
+    ],
+    "hero": [
+      [
+        "http://127.0.0.1:4173/hero-large.jpg",
+        1633543
+      ]
+    ]
+  },
+  "fast": {
+    "rows": 30,
+    "dom": 60,
+    "tasks": [],
+    "hero": [
+      [
+        "http://127.0.0.1:4173/hero-small.jpg",
+        10056
+      ]
+    ]
+  },
+  "console": [
+    "[demo] 捕获到错误（render function）： TypeError: Cannot read properties of null (reading 'name')",
+    "    at Proxy._sfc_render (http://127.0.0.1:5173/src/views/UserProfile.vue:64:46)",
+    "    at renderComponentRoot (http://127.0.0.1:5173/node_modules/.vite/deps/chunk-2IUK3QGJ.js?v=50d478cd:7170:17)"
+  ],
+  "breakpoint": {
+    "fn": "getUser",
+    "location": {
+      "scriptId": "25",
+      "lineNumber": 12,
+      "columnNumber": 2
+    },
+    "values": {
+      "id": 42,
+      "token": null
+    }
+  },
+  "response": [
+    401,
+    "{\"message\":\"未授权：收到的 Authorization 是「Bearer null」\"}"
+  ],
+  "after": "用户主页 #42\n\n姓名：李雷\n\n粉丝 5000 人\n\n看粉丝列表重新请求",
+  "virtualfalse": {
+    "rows": 5000,
+    "tasks": [
+      [
+        1356,
+        343
+      ]
+    ]
+  },
+  "virtualtrue": {
+    "rows": 16,
+    "tasks": []
+  }
+}

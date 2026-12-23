@@ -1,0 +1,27 @@
+{
+  "name": "\u5de5\u7a0b\u5b9e\u9a8c\u5ba4",
+  "appid": "__UNI__LAB6001",
+  "description": "\u8de8\u7aef\u6210\u7ee9\u5bf9\u7167",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "app-plus": {
+    "usingComponents": true
+  },
+  "mp-weixin": {
+    "appid": "",
+    "setting": {
+      "urlCheck": false
+    },
+    "usingComponents": true
+  },
+  "h5": {
+    "router": {
+      "mode": "hash",
+      "base": "./"
+    }
+  },
+  "uniStatistics": {
+    "enable": false
+  }
+}

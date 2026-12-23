@@ -1,0 +1,29 @@
+
+> build
+> npm run h5 && npm run weixin && npm run app
+
+
+> h5
+> uni build -p h5
+
+Compiler version: 5.41（vue3）
+Compiling...
+
+欢迎将web站点部署到uniCloud前端网页托管平台，高速、免费、安全、省心，详见：https://doc.dcloud.net.cn/uniCloud/hosting
+DONE  Build complete.
+
+> weixin
+> uni build -p mp-weixin
+
+Compiler version: 5.41（vue3）
+Compiling...
+DONE  Build complete.
+Run method: open Weixin Mini Program Devtools, import dist\build\mp-weixin run.
+
+> app
+> uni build -p app
+
+Compiler version: 5.41（vue3）
+Compiling...
+DONE  Build complete.
+Run method: open HBuilderX, import dist\build\app run.

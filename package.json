@@ -1,0 +1,27 @@
+{
+  "name": "vue-engineering-lab6",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vue-tsc --noEmit && vite build",
+    "dev": "vite",
+    "api": "node server/server.mjs",
+    "preview": "vite preview",
+    "test": "node --test tests/*.test.mjs",
+    "pages": "npm run build -- --mode pages && npm --prefix perf run build -- --base ./ --outDir ../dist/perf"
+  },
+  "dependencies": {
+    "@tanstack/vue-query": "5.108.9",
+    "lucide-vue-next": "1.0.0",
+    "pinia": "3.0.4",
+    "vue": "3.5.48",
+    "vue-router": "4.6.5"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "@vitejs/plugin-vue": "6.1.2",
+    "typescript": "5.9.3",
+    "vite": "7.3.8",
+    "vue-tsc": "3.4.4"
+  }
+}

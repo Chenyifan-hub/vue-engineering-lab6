@@ -1,0 +1,24 @@
+
+> test
+> node --test tests/*.test.mjs
+
+▶ 真实 HTTP 接口
+  ✔ 匿名 (4.9519ms)
+  ✔ 过期 (2.1163ms)
+  ✔ 本人 (1.5631ms)
+  ✔ 越权 (1.5219ms)
+  ✔ 故障 (1.3282ms)
+  ✔ 聊天 (1.2582ms)
+  ✔ 未知 (1.5928ms)
+  ✔ 读资料 (2.8548ms)
+  ✔ 不同用户的列表 (12.4834ms)
+  ✔ 退出后原会话失效 (1.8619ms)
+✔ 真实 HTTP 接口 (83.3441ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 241.575
